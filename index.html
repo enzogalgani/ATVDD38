@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Timão Store — Camisetas do Corinthians</title>
+  <meta name="description" content="E-commerce oficial temático de camisetas do Corinthians nas cores preto, vermelho e branco. Conheça os mantos de jogo, retrô e treino.">
+  <link rel="icon" type="image/png" href="assets/img/escudo-corinthians.png">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- Barra Superior -->
+  <div class="announcement-bar">
+    Frete Grátis acima de <span>R$ 299,90</span> &nbsp;|&nbsp; Personalização oficial grátis &nbsp;|&nbsp; <span>5% OFF</span> no PIX
+  </div>
+
+  <!-- Cabeçalho -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo" aria-label="Timão Store - Página Inicial">
+        <img src="assets/img/escudo-corinthians.png" alt="Escudo Oficial do Sport Club Corinthians Paulista" class="brand-crest">
+        <div class="brand-text">
+          <span class="brand-name">TIMÃO <em>STORE</em></span>
+          <span class="brand-tagline">Mantos do Coringão</span>
+        </div>
+      </a>
+
+      <nav id="main-nav" class="main-nav" aria-label="Navegação principal">
+        <a href="index.html" class="nav-link active">Início</a>
+        <a href="produtos.html" class="nav-link">Camisetas</a>
+        <a href="produtos.html?categoria=retro" class="nav-link">Linha Retrô</a>
+        <a href="produto.html?id=camisa-corinthians-titular-2026" class="nav-link">Manto 2026</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="icon-btn" data-open-cart aria-label="Abrir carrinho">
+          <span>Carrinho</span>
+          <span class="cart-badge" data-cart-count>0</span>
+        </button>
+        <button type="button" id="mobile-menu-btn" class="mobile-menu-btn" aria-label="Abrir menu">
+          ☰
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Banner Principal com Informações sobre os Produtos -->
+    <section class="hero-banner" aria-label="Banner principal da coleção">
+      <div class="hero-bg">
+        <img src="assets/img/hero-banner.jpg" alt="Camisa titular do Corinthians em destaque no estúdio escuro">
+      </div>
+      <div class="hero-overlay"></div>
+
+      <div class="container">
+        <div class="hero-content">
+          <span class="hero-pill">Nova Coleção Alvinegra 2026/27</span>
+          <h1 class="hero-title">VISTA A GARRA DO <span>CORINGÃO</span></h1>
+          <p class="hero-description">
+            Camisetas desenvolvidas com tecido tecnológico microperfurado Dri-Performance, costura anatômica reforçada e personalização oficial com nome e número. Dos mantos de jogo às relíquias retrô, tudo em preto, vermelho e branco.
+          </p>
+
+          <div class="hero-highlights">
+            <div class="hero-stat">
+              <strong>100% Dry</strong>
+              <span>Tecido respirável de secagem rápida</span>
+            </div>
+            <div class="hero-stat">
+              <strong>P ao XG</strong>
+              <span>Modelagem torcedor, jogador e retrô</span>
+            </div>
+            <div class="hero-stat">
+              <strong>Nome &amp; Nº</strong>
+              <span>Personalização gratuita no manto</span>
+            </div>
+          </div>
+
+          <div class="hero-cta">
+            <a href="produtos.html" class="btn btn-primary">Ver Todas as Camisetas</a>
+            <a href="produto.html?id=camisa-corinthians-titular-2026" class="btn btn-outline-white">Detalhes do Manto I</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Faixa Informativa de Benefícios -->
+    <section class="benefits-strip" aria-label="Diferenciais dos produtos">
+      <div class="container benefits-grid">
+        <div class="benefit-item">
+          <div class="benefit-icon">★</div>
+          <div>
+            <h3>Acabamento de Jogo</h3>
+            <p>Escudo em termotransferência e tecidos leves de alta durabilidade.</p>
+          </div>
+        </div>
+        <div class="benefit-item">
+          <div class="benefit-icon">✎</div>
+          <div>
+            <h3>Personalização Grátis</h3>
+            <p>Adicione seu nome e número favorito direto na página do produto.</p>
+          </div>
+        </div>
+        <div class="benefit-item">
+          <div class="benefit-icon">⚡</div>
+          <div>
+            <h3>Envio Imediato</h3>
+            <p>Frete grátis para todo o Brasil em compras acima de R$ 299,90.</p>
+          </div>
+        </div>
+        <div class="benefit-item">
+          <div class="benefit-icon">↺</div>
+          <div>
+            <h3>Troca Garantida</h3>
+            <p>Primeira troca de tamanho grátis em até 30 dias após a entrega.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Lançamentos e Destaques -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">Seleção da Fiel</span>
+            <h2 class="section-title">MANTOS EM DESTAQUE</h2>
+          </div>
+          <a href="produtos.html" class="btn btn-outline-black btn-sm">Ver Catálogo Completo →</a>
+        </div>
+
+        <div id="featured-products-grid" class="products-grid">
+          <!-- Renderizado dinamicamente por js/main.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Banner Informativo Secundário -->
+    <section class="section section-gray">
+      <div class="container">
+        <div class="split-promo">
+          <div class="split-promo-content">
+            <span class="section-kicker">Edição Especial &amp; Memória</span>
+            <h2>DO SANGUE AO <span class="text-red">ALVINEGRO</span></h2>
+            <p>
+              Explore nossa linha especial que celebra as cores históricas do clube: o branco da paz nas arquibancadas, o preto da raça inabalável e o vermelho da paixão que empurra o time nos 90 minutos.
+            </p>
+            <ul class="promo-features">
+              <li>Camisa III Rubro-Negra com grafismo geométrico exclusivo</li>
+              <li>Camisa Retrô 1990 em algodão penteado com gola polo</li>
+              <li>Camisas de Treino e Goleiro Manga Longa</li>
+            </ul>
+            <div>
+              <a href="produtos.html?categoria=terceira" class="btn btn-primary">Explorar Edições Especiais</a>
+            </div>
+          </div>
+          <div class="split-promo-media">
+            <img src="assets/img/camisa-terceira.jpg" alt="Camisa III do Corinthians Edição Especial">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção das 3 Cores Principais -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">Identidade Visual</span>
+            <h2 class="section-title">NOSSAS 3 CORES PRINCIPAIS</h2>
+          </div>
+        </div>
+
+        <div class="palette-showcase">
+          <div class="palette-card swatch-black">
+            <span class="palette-hex">#0B0B0D</span>
+            <h3>PRETO CORINTIANO</h3>
+            <p>Base estrutural, força, contraste e tradição das noites históricas do Timão.</p>
+          </div>
+          <div class="palette-card swatch-red">
+            <span class="palette-hex">#C8102E</span>
+            <h3>VERMELHO SANGUE</h3>
+            <p>Cor de destaque para chamadas de ação, paixão da Fiel e detalhes dos mantos.</p>
+          </div>
+          <div class="palette-card swatch-white">
+            <span class="palette-hex">#FFFFFF</span>
+            <h3>BRANCO ALVINEGRO</h3>
+            <p>Clareza na leitura, elegância no catálogo e o brilho do manto titular.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Rodapé -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3 class="footer-title">TIMÃO <span class="text-red">STORE</span></h3>
+          <p style="font-size:0.88rem; color:#A1A1AA; max-width:300px;">
+            Loja conceito dedicada às camisetas do Corinthians. Desenvolvida com HTML5, CSS3 e JavaScript puro nas cores preto, vermelho e branco.
+          </p>
+        </div>
+        <div>
+          <h4 class="footer-title">Navegação</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Página Inicial</a></li>
+            <li><a href="produtos.html">Listagem de Produtos</a></li>
+            <li><a href="produto.html?id=camisa-corinthians-titular-2026">Detalhes do Produto</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-title">Categorias</h4>
+          <ul class="footer-links">
+            <li><a href="produtos.html?categoria=titular">Manto Titular</a></li>
+            <li><a href="produtos.html?categoria=reserva">Manto Reserva</a></li>
+            <li><a href="produtos.html?categoria=retro">Linha Retrô</a></li>
+            <li><a href="produtos.html?categoria=treino">Treino &amp; Goleiro</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-title">Atendimento</h4>
+          <ul class="footer-links">
+            <li><a href="produtos.html">Guia de Tamanhos (P ao XG)</a></li>
+            <li><a href="produtos.html">Prazo de Entrega</a></li>
+            <li><a href="produtos.html">Política de Trocas</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Timão Store — Projeto E-commerce Corinthians</span>
+        <span>Paleta Oficial: Preto (#0B0B0D) • Vermelho (#C8102E) • Branco (#FFFFFF)</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

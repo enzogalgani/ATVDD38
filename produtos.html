@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catálogo de Camisetas | Timão Store</title>
+  <meta name="description" content="Listagem completa de camisetas do Corinthians: titular, reserva, terceiro manto, retrô, treino e goleiro.">
+  <link rel="icon" type="image/png" href="assets/img/escudo-corinthians.png">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- Barra Superior -->
+  <div class="announcement-bar">
+    Frete Grátis acima de <span>R$ 299,90</span> &nbsp;|&nbsp; Personalização oficial grátis &nbsp;|&nbsp; <span>5% OFF</span> no PIX
+  </div>
+
+  <!-- Cabeçalho -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo" aria-label="Timão Store - Página Inicial">
+        <img src="assets/img/escudo-corinthians.png" alt="Escudo Oficial do Sport Club Corinthians Paulista" class="brand-crest">
+        <div class="brand-text">
+          <span class="brand-name">TIMÃO <em>STORE</em></span>
+          <span class="brand-tagline">Mantos do Coringão</span>
+        </div>
+      </a>
+
+      <nav id="main-nav" class="main-nav" aria-label="Navegação principal">
+        <a href="index.html" class="nav-link">Início</a>
+        <a href="produtos.html" class="nav-link active">Camisetas</a>
+        <a href="produtos.html?categoria=retro" class="nav-link">Linha Retrô</a>
+        <a href="produto.html?id=camisa-corinthians-titular-2026" class="nav-link">Manto 2026</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="icon-btn" data-open-cart aria-label="Abrir carrinho">
+          <span>Carrinho</span>
+          <span class="cart-badge" data-cart-count>0</span>
+        </button>
+        <button type="button" id="mobile-menu-btn" class="mobile-menu-btn" aria-label="Abrir menu">
+          ☰
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Cabeçalho da Página de Listagem -->
+    <section class="page-banner">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Início</a>
+          <span>/</span>
+          <span class="current">Camisetas do Corinthians</span>
+        </nav>
+        <h1>CATÁLOGO DE <span class="text-red">CAMISETAS</span></h1>
+        <p>Escolha seu manto oficial, filtre por categoria e clique em qualquer modelo para personalizar com nome e número.</p>
+      </div>
+    </section>
+
+    <!-- Filtros e Grid de Produtos -->
+    <section class="section" style="padding-top: 24px;">
+      <div class="container">
+        <div class="catalog-toolbar">
+          <div class="filter-pills" role="group" aria-label="Filtrar por categoria">
+            <button type="button" class="filter-pill active" data-category="todas">Todas</button>
+            <button type="button" class="filter-pill" data-category="titular">Titular</button>
+            <button type="button" class="filter-pill" data-category="reserva">Reserva</button>
+            <button type="button" class="filter-pill" data-category="terceira">Terceiro Manto</button>
+            <button type="button" class="filter-pill" data-category="retro">Retrô</button>
+            <button type="button" class="filter-pill" data-category="treino">Treino</button>
+            <button type="button" class="filter-pill" data-category="goleiro">Goleiro</button>
+          </div>
+
+          <div class="catalog-controls">
+            <label for="catalog-search" class="sr-only">Buscar camisetas</label>
+            <input type="search" id="catalog-search" class="search-input" placeholder="Buscar camiseta...">
+
+            <label for="catalog-sort" class="sr-only">Ordenar por</label>
+            <select id="catalog-sort" class="sort-select">
+              <option value="featured">Destaques</option>
+              <option value="price-asc">Menor Preço</option>
+              <option value="price-desc">Maior Preço</option>
+              <option value="rating">Melhor Avaliadas</option>
+            </select>
+          </div>
+        </div>
+
+        <p id="results-count" class="results-meta">Carregando produtos...</p>
+
+        <div id="catalog-grid" class="products-grid">
+          <!-- Renderizado dinamicamente por js/catalog.js -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Rodapé -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3 class="footer-title">TIMÃO <span class="text-red">STORE</span></h3>
+          <p style="font-size:0.88rem; color:#A1A1AA; max-width:300px;">
+            Loja conceito dedicada às camisetas do Corinthians. Desenvolvida com HTML5, CSS3 e JavaScript puro nas cores preto, vermelho e branco.
+          </p>
+        </div>
+        <div>
+          <h4 class="footer-title">Navegação</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Página Inicial</a></li>
+            <li><a href="produtos.html">Listagem de Produtos</a></li>
+            <li><a href="produto.html?id=camisa-corinthians-titular-2026">Detalhes do Produto</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-title">Categorias</h4>
+          <ul class="footer-links">
+            <li><a href="produtos.html?categoria=titular">Manto Titular</a></li>
+            <li><a href="produtos.html?categoria=reserva">Manto Reserva</a></li>
+            <li><a href="produtos.html?categoria=retro">Linha Retrô</a></li>
+            <li><a href="produtos.html?categoria=treino">Treino &amp; Goleiro</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-title">Atendimento</h4>
+          <ul class="footer-links">
+            <li><a href="produtos.html">Guia de Tamanhos (P ao XG)</a></li>
+            <li><a href="produtos.html">Prazo de Entrega</a></li>
+            <li><a href="produtos.html">Política de Trocas</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Timão Store — Projeto E-commerce Corinthians</span>
+        <span>Paleta Oficial: Preto (#0B0B0D) • Vermelho (#C8102E) • Branco (#FFFFFF)</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/catalog.js"></script>
+</body>
+</html>
